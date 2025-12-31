@@ -1,0 +1,19 @@
+.{
+    .name = .zwl,
+    .version = "1.0.0",
+    .fingerprint = 0x825df6d62ab34d1e,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .zxml = .{
+            .url = "https://github.com/ItaloYt/ZigXML/archive/refs/tags/v1.0.1.tar.gz",
+            .hash = "zxml-1.0.1-wyj-7Q-lAQAho-OTmUhst8b7uP9-bwADA_9HiTZOfK3q",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README",
+        "UNLICENSE"
+    },
+}
